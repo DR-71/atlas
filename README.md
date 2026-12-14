@@ -4,6 +4,8 @@
 
 > **SHAVU is inventory-neutral — never a developer and never representing sellers against you.** Exploring neighborhoods, planning a Pilot Trip, auditing off-platform homes, and opening a private Deal Room are 100% free with zero obligation and zero spam.
 
+**Live Platform:** [shavu-ashy-ten.vercel.app](https://shavu-ashy-ten.vercel.app)
+
 ---
 
 ## Core Principles
@@ -30,5 +32,5 @@
 
 ## Deployment & History
 
-- Deployed as a static site on Vercel directly from `index.html` and `vercel.json`.
+- Deployed as a static site on Vercel at [https://shavu-ashy-ten.vercel.app](https://shavu-ashy-ten.vercel.app) directly from `index.html` and `vercel.json`.
 - *Note:* During early prototyping, the platform used the working name *Atlas*. `index.html` preserves a read-only `localStorage` fallback for `atlas_il_v6_account` / `atlas_il_v4_account` solely to migrate existing local browser sessions cleanly to `shavu_il_v6_account`.

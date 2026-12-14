@@ -7,6 +7,7 @@ Always-on instructions for Gemini and Antigravity sessions working in this repos
 - **Platform Name:** Always refer to the platform as **SHAVU** (styled in all caps: `SHAVU`), never `Atlas`.
 - **Monogram & Aesthetic:** Single-letter mark `S` (`#FAF8F5` warm limestone on `#1E3A2F` deep cypress green), matching a calm, Bauhaus-minimalist editorial design system.
 - **Repository:** `DR-71/shavu` (note: an earlier prototyping checkout may still sit locally under the directory path `atlas`, while the product, repository, UI, documentation, and communications are exclusively **SHAVU**).
+- **Live URL:** https://shavu-ashy-ten.vercel.app
 
 ## Core Positioning
 
